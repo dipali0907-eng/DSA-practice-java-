@@ -1,0 +1,10 @@
+
+ class First
+{
+    public static void main(String args[]) 
+    {
+        String str="Aishwarya";
+        System.out.println(str.compareTo("Aishwarya"));
+        
+    }
+}           
